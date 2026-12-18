@@ -105,13 +105,13 @@ Hey! I'm **Parth Bhat** — a developer learning, building, experimenting, and t
 ## 🧊 3D Contribution Graph
 
 <div align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D GitHub contribution graph" />
+  <img src="./profile-3d-contrib/profile-night-view.svg" width="100%">
 </div>
 
 ## 🐍 Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/parthbhat-stack08/parthbhat-stack08/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
+ <img src="https://raw.githubusercontent.com/parthbhat-stack08/parthbhat-stack08/output/github-contribution-grid-snake-dark.svg" width="100%">
 </div>
 
 ---
