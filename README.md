@@ -43,75 +43,57 @@ Hey! I'm **Parth Bhat** — a developer learning, building, experimenting, and t
 
 </div>
 
+
 ## 🚀 Featured Projects
 
 <div align="center">
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center">
 
-### ✍️ BlogSphere
-
-A full-stack blogging platform built with the MERN stack.
-
+<h3>✍️ BlogSphere</h3>
+<p>Full-stack blogging platform built with MERN.</p>
 <a href="https://github.com/parthbhat-stack08/BlogSphere">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=parthbhat-stack08&repo=BlogSphere&theme=tokyonight&hide_border=true" width="100%" />
+<img src="https://img.shields.io/badge/VIEW_PROJECT-BlogSphere-7C3AED?style=for-the-badge&logo=github" />
 </a>
-
-<a href="https://github.com/parthbhat-stack08/BlogSphere">
-View Repository →
-</a>
+<br/>
+<img src="https://img.shields.io/badge/MERN-Stack-6366F1?style=flat-square"/>
 
 </td>
+<td width="50%" align="center">
 
-<td width="50%" valign="top">
-
-### 🛍️ Siddimart
-
-A fashion and e-commerce platform showcasing elegant collections.
-
+<h3>🛍️ Siddimart</h3>
+<p>Fashion and e-commerce platform.</p>
 <a href="https://github.com/parthbhat-stack08/siddimart-fashion">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=parthbhat-stack08&repo=siddimart-fashion&theme=tokyonight&hide_border=true" width="100%" />
+<img src="https://img.shields.io/badge/VIEW_PROJECT-Siddimart-DB2777?style=for-the-badge&logo=github" />
 </a>
-
-<a href="https://github.com/parthbhat-stack08/siddimart-fashion">
-View Repository →
-</a>
+<br/>
+<img src="https://img.shields.io/badge/E--Commerce-Fashion-EC4899?style=flat-square"/>
 
 </td>
 </tr>
-
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center">
 
-### 🤖 Jarvis 45
-
-A Gemini-powered AI desktop assistant with voice interaction.
-
+<h3>🤖 Jarvis 45</h3>
+<p>Gemini-powered AI desktop assistant.</p>
 <a href="https://github.com/parthbhat-stack08/jarvis-45">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=parthbhat-stack08&repo=jarvis-45&theme=tokyonight&hide_border=true" width="100%" />
+<img src="https://img.shields.io/badge/VIEW_PROJECT-Jarvis-2563EB?style=for-the-badge&logo=github" />
 </a>
-
-<a href="https://github.com/parthbhat-stack08/jarvis-45">
-View Repository →
-</a>
+<br/>
+<img src="https://img.shields.io/badge/AI-Assistant-3B82F6?style=flat-square"/>
 
 </td>
+<td width="50%" align="center">
 
-<td width="50%" valign="top">
-
-### 🛡️ Browser Security
-
-A project focused on browser security and protection.
-
+<h3>🛡️ Browser Security</h3>
+<p>Browser security and protection project.</p>
 <a href="https://github.com/parthbhat-stack08/browser-security">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=parthbhat-stack08&repo=browser-security&theme=tokyonight&hide_border=true" width="100%" />
+<img src="https://img.shields.io/badge/VIEW_PROJECT-Browser_Security-0891B2?style=for-the-badge&logo=github" />
 </a>
-
-<a href="https://github.com/parthbhat-stack08/browser-security">
-View Repository →
-</a>
+<br/>
+<img src="https://img.shields.io/badge/Cyber-Security-06B6D4?style=flat-square"/>
 
 </td>
 </tr>
@@ -119,14 +101,6 @@ View Repository →
 
 </div>
 
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=parthbhat-stack08&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=parthbhat-stack08&theme=tokyonight&hide_border=true" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parthbhat-stack08&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
 
 ## 🧊 3D Contribution Graph
 
