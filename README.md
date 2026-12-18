@@ -46,18 +46,77 @@ Hey! I'm **Parth Bhat** — a developer learning, building, experimenting, and t
 ## 🚀 Featured Projects
 
 <div align="center">
-  <a href="https://github.com/parthbhat-stack08/portfolio-web">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=parthbhat-stack08&repo=portfolio-web&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/parthbhat-stack08/weather-app">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=parthbhat-stack08&repo=weather-app&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/parthbhat-stack08/zomato-project">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=parthbhat-stack08&repo=zomato-project&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/parthbhat-stack08/snowfall">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=parthbhat-stack08&repo=snowfall&theme=tokyonight&hide_border=true" />
-  </a>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ✍️ BlogSphere
+
+A full-stack blogging platform built with the MERN stack.
+
+<a href="https://github.com/parthbhat-stack08/BlogSphere">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=parthbhat-stack08&repo=BlogSphere&theme=tokyonight&hide_border=true" width="100%" />
+</a>
+
+<a href="https://github.com/parthbhat-stack08/BlogSphere">
+View Repository →
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🛍️ Siddimart
+
+A fashion and e-commerce platform showcasing elegant collections.
+
+<a href="https://github.com/parthbhat-stack08/siddimart-fashion">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=parthbhat-stack08&repo=siddimart-fashion&theme=tokyonight&hide_border=true" width="100%" />
+</a>
+
+<a href="https://github.com/parthbhat-stack08/siddimart-fashion">
+View Repository →
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 Jarvis 45
+
+A Gemini-powered AI desktop assistant with voice interaction.
+
+<a href="https://github.com/parthbhat-stack08/jarvis-45">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=parthbhat-stack08&repo=jarvis-45&theme=tokyonight&hide_border=true" width="100%" />
+</a>
+
+<a href="https://github.com/parthbhat-stack08/jarvis-45">
+View Repository →
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🛡️ Browser Security
+
+A project focused on browser security and protection.
+
+<a href="https://github.com/parthbhat-stack08/browser-security">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=parthbhat-stack08&repo=browser-security&theme=tokyonight&hide_border=true" width="100%" />
+</a>
+
+<a href="https://github.com/parthbhat-stack08/browser-security">
+View Repository →
+</a>
+
+</td>
+</tr>
+</table>
+
 </div>
 
 ## 📊 GitHub Analytics
